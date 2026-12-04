@@ -4,6 +4,8 @@ A QR-linked photo memory gallery.
 
 **Live:** https://scrutinizers1.github.io/staff-memories-2026/
 
+**Internet Archive snapshot:** https://web.archive.org/web/20261204212240/https://scrutinizers1.github.io/staff-memories-2026/
+
 ## What is here
 
 - `photos/` — 9 unique gallery images, copied byte-for-byte from the originals.
