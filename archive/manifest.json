@@ -1,0 +1,107 @@
+{
+  "title": "Staff Recognition Memories 2026",
+  "generated": "2026-12-04T21:17:15+00:00",
+  "source_files": [
+    {
+      "source": "photo_2026-12-04_23-04-08.jpg",
+      "sha256": "b790cc22a1184a8e09fad929f700255c878bc6ee06ca114f3e4bf1c8c204fc16",
+      "bytes": 213336,
+      "width": 1280,
+      "height": 854,
+      "duplicate": false,
+      "gallery_id": "01",
+      "gallery_path": "photos/01.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-05-02.jpg",
+      "sha256": "bfb67e9c3a9e0903d40430dbe5fb088d65c8f3c5b4b0a86b52c504a2c32554fc",
+      "bytes": 253922,
+      "width": 1280,
+      "height": 960,
+      "duplicate": false,
+      "gallery_id": "02",
+      "gallery_path": "photos/02.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-05-05.jpg",
+      "sha256": "e2f19c938784a5a9299f01851723e83c65d04cea87532b523992c02d86efe060",
+      "bytes": 256582,
+      "width": 1280,
+      "height": 960,
+      "duplicate": false,
+      "gallery_id": "03",
+      "gallery_path": "photos/03.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-05-08.jpg",
+      "sha256": "ecbfd78128b985681989ec97c96af6d3ed334c91abba14fa50e7434bc4004011",
+      "bytes": 228166,
+      "width": 1280,
+      "height": 960,
+      "duplicate": false,
+      "gallery_id": "04",
+      "gallery_path": "photos/04.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-05-11.jpg",
+      "sha256": "880cab9ccbb6e0a68f0ecd1ef2d6add2f21747c0d7d3be0d63c23645b8c9497d",
+      "bytes": 229976,
+      "width": 1280,
+      "height": 960,
+      "duplicate": false,
+      "gallery_id": "05",
+      "gallery_path": "photos/05.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-05-13.jpg",
+      "sha256": "45bddc4a071813f5b57b2f800c168d86449420c8c161961755900856c3d9f508",
+      "bytes": 240455,
+      "width": 1280,
+      "height": 960,
+      "duplicate": false,
+      "gallery_id": "06",
+      "gallery_path": "photos/06.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-06-16.jpg",
+      "sha256": "468a088079e470d12c5d2792d3e708b38d6bc8ff9b85052aaa043d94497dcd3b",
+      "bytes": 312598,
+      "width": 960,
+      "height": 1280,
+      "duplicate": false,
+      "gallery_id": "07",
+      "gallery_path": "photos/07.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-06-19.jpg",
+      "sha256": "45a894a5772f54a4a7cfe4beccec0fd7d522e9c9d99dc72c9052f8fb1d15e237",
+      "bytes": 337095,
+      "width": 960,
+      "height": 1280,
+      "duplicate": false,
+      "gallery_id": "08",
+      "gallery_path": "photos/08.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-06-39.jpg",
+      "sha256": "fc9e01e046e0fe250f1f94ed6832f225d49668f65c71ad1a866c9e7fa6324194",
+      "bytes": 314903,
+      "width": 960,
+      "height": 1280,
+      "duplicate": false,
+      "gallery_id": "09",
+      "gallery_path": "photos/09.jpg"
+    },
+    {
+      "source": "photo_2026-12-04_23-06-28.jpg",
+      "sha256": "45a894a5772f54a4a7cfe4beccec0fd7d522e9c9d99dc72c9052f8fb1d15e237",
+      "bytes": 337095,
+      "width": 960,
+      "height": 1280,
+      "duplicate": true
+    }
+  ],
+  "gallery_count": 9,
+  "original_count": 10,
+  "note": "All original JPEG bytes are preserved unchanged. The 23-06-28 photo is an exact duplicate of 23-06-19 and is intentionally shown only once."
+}
